@@ -1,0 +1,285 @@
+<!-- SECCIÓN DE ANÁLISIS AVANZADO Y TENDENCIAS -->
+
+    <!-- GRÁFICOS Y ANÁLISIS EN VIVO -->
+    <div class="main-card" style="margin-top: 40px;">
+        <div class="section-header mb-4">
+            <i class="fas fa-chart-area"></i> Análisis en Vivo y Tendencias de Mercado
+        </div>
+
+        <div class="row g-4">
+            <!-- GRÁFICO PRINCIPAL -->
+            <div class="col-lg-8">
+                <div style="background: rgba(0, 0, 0, 0.2); border: 1px solid var(--border-color); border-radius: 15px; padding: 25px; height: 350px; display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center; color: var(--text-secondary);">
+                        <i class="fas fa-chart-line" style="font-size: 3rem; color: var(--accent-green); margin-bottom: 15px;"></i>
+                        <p>Gráfico de Análisis de Sentimiento</p>
+                        <small>Integrar con Chart.js o D3.js para visualización en tiempo real</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INDICADORES CLAVE -->
+            <div class="col-lg-4">
+                <div class="stat-card" style="background: linear-gradient(135deg, rgba(0, 255, 136, 0.1) 0%, rgba(0, 212, 255, 0.1) 100%); border: 1px solid var(--accent-green);">
+                    <div style="font-size: 2.5rem; margin-bottom: 10px;">📈</div>
+                    <div class="stat-value">+24.5%</div>
+                    <div class="stat-label">Rendimiento Positivo</div>
+                    <small style="color: var(--accent-green); margin-top: 10px; display: block;">↑ En los últimos 7 días</small>
+                </div>
+
+                <div class="stat-card" style="background: linear-gradient(135deg, rgba(249, 115, 22, 0.1) 0%, rgba(239, 68, 68, 0.1) 100%); border: 1px solid #f97316; margin-top: 15px;">
+                    <div style="font-size: 2.5rem; margin-bottom: 10px;">⚡</div>
+                    <div class="stat-value">4.8/5</div>
+                    <div class="stat-label">Confianza del Análisis</div>
+                    <small style="color: #f97316; margin-top: 10px; display: block;">Excelente predicción</small>
+                </div>
+
+                <div class="stat-card" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(0, 212, 255, 0.1) 100%); border: 1px solid var(--accent-blue); margin-top: 15px;">
+                    <div style="font-size: 2.5rem; margin-bottom: 10px;">🔄</div>
+                    <div class="stat-value">847</div>
+                    <div class="stat-label">Análisis Procesados</div>
+                    <small style="color: var(--accent-blue); margin-top: 10px; display: block;">Total en esta sesión</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HISTORIAL Y RECOMENDACIONES -->
+    <div class="main-card" style="margin-top: 40px;">
+        <div class="row g-4">
+            <!-- HISTORIAL DE ANÁLISIS -->
+            <div class="col-lg-6">
+                <div class="section-header mb-4">
+                    <i class="fas fa-history"></i> Historial Reciente de Análisis
+                </div>
+
+                <div class="timeline-container" style="max-height: 400px; overflow-y: auto; padding-right: 15px;">
+                    <!-- ITEM 1 -->
+                    <div class="timeline-item" style="display: flex; gap: 15px; margin-bottom: 20px; padding: 15px; background: rgba(0, 0, 0, 0.2); border-radius: 10px; border-left: 4px solid var(--accent-green);">
+                        <div style="width: 40px; height: 40px; background: linear-gradient(135deg, var(--accent-green), var(--accent-blue)); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                            <i class="fas fa-thumbs-up" style="color: white; font-size: 1rem;"></i>
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="font-weight: 700; color: var(--text-main);">Análisis Positivo Detectado</div>
+                            <small style="color: var(--text-secondary);">Sector: Tecnología | Confianza: 92%</small>
+                            <div style="margin-top: 8px; font-size: 0.85rem; color: var(--accent-green);">Hace 15 minutos</div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 2 -->
+                    <div class="timeline-item" style="display: flex; gap: 15px; margin-bottom: 20px; padding: 15px; background: rgba(0, 0, 0, 0.2); border-radius: 10px; border-left: 4px solid var(--accent-yellow);">
+                        <div style="width: 40px; height: 40px; background: linear-gradient(135deg, var(--accent-yellow), #f97316); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                            <i class="fas fa-minus" style="color: white; font-size: 1rem;"></i>
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="font-weight: 700; color: var(--text-main);">Análisis Neutral</div>
+                            <small style="color: var(--text-secondary);">Sector: Energía | Confianza: 87%</small>
+                            <div style="margin-top: 8px; font-size: 0.85rem; color: var(--accent-yellow);">Hace 42 minutos</div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 3 -->
+                    <div class="timeline-item" style="display: flex; gap: 15px; margin-bottom: 20px; padding: 15px; background: rgba(0, 0, 0, 0.2); border-radius: 10px; border-left: 4px solid var(--accent-red);">
+                        <div style="width: 40px; height: 40px; background: linear-gradient(135deg, var(--accent-red), #dc2626); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                            <i class="fas fa-thumbs-down" style="color: white; font-size: 1rem;"></i>
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="font-weight: 700; color: var(--text-main);">Análisis Negativo Detectado</div>
+                            <small style="color: var(--text-secondary);">Sector: Finanzas | Confianza: 89%</small>
+                            <div style="margin-top: 8px; font-size: 0.85rem; color: var(--accent-red);">Hace 1 hora</div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 4 -->
+                    <div class="timeline-item" style="display: flex; gap: 15px; margin-bottom: 20px; padding: 15px; background: rgba(0, 0, 0, 0.2); border-radius: 10px; border-left: 4px solid var(--accent-green);">
+                        <div style="width: 40px; height: 40px; background: linear-gradient(135deg, var(--accent-green), #16a34a); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                            <i class="fas fa-star" style="color: white; font-size: 1rem;"></i>
+                        </div>
+                        <div style="flex: 1;">
+                            <div style="font-weight: 700; color: var(--text-main);">Oportunidad Detectada</div>
+                            <small style="color: var(--text-secondary);">Sector: Retail | Confianza: 95%</small>
+                            <div style="margin-top: 8px; font-size: 0.85rem; color: var(--accent-green);">Hace 2 horas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RECOMENDACIONES Y ACCIONES -->
+            <div class="col-lg-6">
+                <div class="section-header mb-4">
+                    <i class="fas fa-lightbulb"></i> Recomendaciones IA
+                </div>
+
+                <!-- RECOMENDACIÓN 1 -->
+                <div class="news-card" style="margin-bottom: 15px; border-left-color: var(--accent-green);">
+                    <div style="display: flex; justify-content: space-between; align-items: start;">
+                        <div>
+                            <h5 style="margin: 0 0 8px 0; color: var(--accent-green);">✓ Oportunidad de Compra</h5>
+                            <p style="margin: 0; color: var(--text-secondary); font-size: 0.9rem;">El sector tecnológico muestra tendencia positiva sostenida. Indicadores favorables para entrada.</p>
+                        </div>
+                        <span style="background: rgba(0, 255, 136, 0.2); color: var(--accent-green); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;">COMPRA</span>
+                    </div>
+                </div>
+
+                <!-- RECOMENDACIÓN 2 -->
+                <div class="news-card" style="margin-bottom: 15px; border-left-color: var(--accent-yellow);">
+                    <div style="display: flex; justify-content: space-between; align-items: start;">
+                        <div>
+                            <h5 style="margin: 0 0 8px 0; color: var(--accent-yellow);">⚠ Esperar Confirmación</h5>
+                            <p style="margin: 0; color: var(--text-secondary); font-size: 0.9rem;">Mercado en zona neutra. Se recomienda esperar señal de confirmación antes de actuar.</p>
+                        </div>
+                        <span style="background: rgba(255, 215, 0, 0.2); color: var(--accent-yellow); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;">ESPERA</span>
+                    </div>
+                </div>
+
+                <!-- RECOMENDACIÓN 3 -->
+                <div class="news-card" style="margin-bottom: 15px; border-left-color: var(--accent-red);">
+                    <div style="display: flex; justify-content: space-between; align-items: start;">
+                        <div>
+                            <h5 style="margin: 0 0 8px 0; color: var(--accent-red);">✗ Señal de Alerta</h5>
+                            <p style="margin: 0; color: var(--text-secondary); font-size: 0.9rem;">Riesgo detectado en finanzas. Se recomienda tomar posiciones defensivas u observar.</p>
+                        </div>
+                        <span style="background: rgba(255, 77, 77, 0.2); color: var(--accent-red); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;">VENTA</span>
+                    </div>
+                </div>
+
+                <!-- BOTONES DE ACCIÓN -->
+                <div style="margin-top: 25px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                    <button style="background: linear-gradient(135deg, var(--accent-green), #16a34a); color: white; border: none; padding: 12px; border-radius: 10px; font-weight: 700; cursor: pointer; transition: all 0.3s ease;">
+                        <i class="fas fa-download"></i> Descargar Reporte
+                    </button>
+                    <button style="background: linear-gradient(135deg, var(--accent-blue), #0891b2); color: white; border: none; padding: 12px; border-radius: 10px; font-weight: 700; cursor: pointer; transition: all 0.3s ease;">
+                        <i class="fas fa-bell"></i> Configurar Alertas
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MÉTRICAS AVANZADAS -->
+    <div class="main-card" style="margin-top: 40px;">
+        <div class="section-header mb-4">
+            <i class="fas fa-sliders-h"></i> Métricas Avanzadas del Sistema
+        </div>
+
+        <div class="stats-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+            <!-- MÉTRICA 1 -->
+            <div class="stat-card">
+                <div style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Eficiencia IA</div>
+                <div style="position: relative; width: 100%; height: 120px; margin: 15px 0;">
+                    <svg viewBox="0 0 100 100" style="width: 100%; height: 100%;">
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="6"/>
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="var(--accent-green)" stroke-width="6" stroke-dasharray="251.3 251.3" stroke-dashoffset="0" style="transform: rotate(-90deg); transform-origin: 50px 50px;"/>
+                        <text x="50" y="50" text-anchor="middle" dy="0.3em" style="font-size: 20px; font-weight: 700; fill: var(--accent-green);">96%</text>
+                    </svg>
+                </div>
+                <small style="color: var(--text-secondary);">Rendimiento Operativo</small>
+            </div>
+
+            <!-- MÉTRICA 2 -->
+            <div class="stat-card">
+                <div style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Exactitud</div>
+                <div style="position: relative; width: 100%; height: 120px; margin: 15px 0;">
+                    <svg viewBox="0 0 100 100" style="width: 100%; height: 100%;">
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="6"/>
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="#3b82f6" stroke-width="6" stroke-dasharray="218.35 251.3" stroke-dashoffset="0" style="transform: rotate(-90deg); transform-origin: 50px 50px;"/>
+                        <text x="50" y="50" text-anchor="middle" dy="0.3em" style="font-size: 20px; font-weight: 700; fill: #3b82f6;">87%</text>
+                    </svg>
+                </div>
+                <small style="color: var(--text-secondary);">Predicciones Correctas</small>
+            </div>
+
+            <!-- MÉTRICA 3 -->
+            <div class="stat-card">
+                <div style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Tiempo Respuesta</div>
+                <div style="position: relative; width: 100%; height: 120px; margin: 15px 0;">
+                    <svg viewBox="0 0 100 100" style="width: 100%; height: 100%;">
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="var(--border-color)" stroke-width="6"/>
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="#f97316" stroke-width="6" stroke-dasharray="238.23 251.3" stroke-dashoffset="0" style="transform: rotate(-90deg); transform-origin: 50px 50px;"/>
+                        <text x="50" y="50" text-anchor="middle" dy="0.3em" style="font-size: 18px; font-weight: 700; fill: #f97316;">245ms</text>
+                    </svg>
+                </div>
+                <small style="color: var(--text-secondary);">Promedio Procesamiento</small>
+            </div>
+
+            <!-- MÉTRICA 4 -->
+            <div class="stat-card">
+                <div style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Cobertura</div>
+                <div>
+                    <div style="display: flex; align-items: center; gap: 10px; margin: 15px 0;">
+                        <div style="flex: 1; height: 8px; background: var(--border-color); border-radius: 10px; overflow: hidden;">
+                            <div style="width: 92%; height: 100%; background: linear-gradient(90deg, var(--accent-green), var(--accent-blue)); border-radius: 10px;"></div>
+                        </div>
+                        <span style="font-weight: 700; color: var(--accent-green); font-size: 1.2rem;">92%</span>
+                    </div>
+                    <small style="color: var(--text-secondary);">Sectores Monitoreados</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTORES PRINCIPALES -->
+    <div class="main-card" style="margin-top: 40px; margin-bottom: 40px;">
+        <div class="section-header mb-4">
+            <i class="fas fa-building"></i> Análisis por Sectores
+        </div>
+
+        <div class="row g-3">
+            <!-- SECTOR 1 -->
+            <div class="col-md-4">
+                <div style="background: linear-gradient(135deg, rgba(0, 255, 136, 0.15) 0%, rgba(0, 0, 0, 0.2) 100%); border: 1px solid var(--accent-green); border-radius: 12px; padding: 20px; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <h6 style="margin: 0; color: var(--text-main); font-weight: 700;">Tecnología</h6>
+                        <i class="fas fa-laptop" style="color: var(--accent-green); font-size: 1.5rem;"></i>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                        <div style="flex: 1; height: 6px; background: var(--border-color); border-radius: 10px; overflow: hidden;">
+                            <div style="width: 78%; height: 100%; background: var(--accent-green); border-radius: 10px;"></div>
+                        </div>
+                        <span style="font-weight: 700; color: var(--accent-green);">78%</span>
+                    </div>
+                    <small style="color: var(--text-secondary); display: flex; align-items: center; gap: 5px;">
+                        <i class="fas fa-arrow-up" style="color: var(--accent-green);"></i> Tendencia Positiva
+                    </small>
+                </div>
+            </div>
+
+            <!-- SECTOR 2 -->
+            <div class="col-md-4">
+                <div style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.15) 0%, rgba(0, 0, 0, 0.2) 100%); border: 1px solid var(--accent-yellow); border-radius: 12px; padding: 20px; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <h6 style="margin: 0; color: var(--text-main); font-weight: 700;">Finanzas</h6>
+                        <i class="fas fa-landmark" style="color: var(--accent-yellow); font-size: 1.5rem;"></i>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                        <div style="flex: 1; height: 6px; background: var(--border-color); border-radius: 10px; overflow: hidden;">
+                            <div style="width: 54%; height: 100%; background: var(--accent-yellow); border-radius: 10px;"></div>
+                        </div>
+                        <span style="font-weight: 700; color: var(--accent-yellow);">54%</span>
+                    </div>
+                    <small style="color: var(--text-secondary); display: flex; align-items: center; gap: 5px;">
+                        <i class="fas fa-minus" style="color: var(--accent-yellow);"></i> Neutral
+                    </small>
+                </div>
+            </div>
+
+            <!-- SECTOR 3 -->
+            <div class="col-md-4">
+                <div style="background: linear-gradient(135deg, rgba(255, 77, 77, 0.15) 0%, rgba(0, 0, 0, 0.2) 100%); border: 1px solid var(--accent-red); border-radius: 12px; padding: 20px; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <h6 style="margin: 0; color: var(--text-main); font-weight: 700;">Energía</h6>
+                        <i class="fas fa-bolt" style="color: var(--accent-red); font-size: 1.5rem;"></i>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                        <div style="flex: 1; height: 6px; background: var(--border-color); border-radius: 10px; overflow: hidden;">
+                            <div style="width: 38%; height: 100%; background: var(--accent-red); border-radius: 10px;"></div>
+                        </div>
+                        <span style="font-weight: 700; color: var(--accent-red);">38%</span>
+                    </div>
+                    <small style="color: var(--text-secondary); display: flex; align-items: center; gap: 5px;">
+                        <i class="fas fa-arrow-down" style="color: var(--accent-red);"></i> Tendencia Negativa
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
